@@ -5,7 +5,7 @@
 ## 環境
 - Python 3.9 以上；套件：`pip install openai pandas numpy statsmodels matplotlib openpyxl`
 - 模型：OpenAI GPT-4.1（gpt-4.1-2025-04-14），temperature = 1、top_p = 1、max_tokens = 200
-- 實驗執行日：2026-12-08；共 35,489 次 API 呼叫，格式錯誤率 0%（見 `data/run_log.jsonl`）
+- 實驗執行日：2026-12-08；共 35,489 次 API 呼叫，格式錯誤率幾乎為 0%（見 `data/run_log.jsonl`）
 
 ## 組別代號對照（重要）
 報告與程式的組別代號不同：
