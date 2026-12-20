@@ -1,4 +1,3 @@
-# Memory-Design-and-Behavioral-Credibility-of-AI-Investor-Agents
 # 重現資料包：AI 投資人代理人的記憶設計與行為可信度
 
 本資料包包含實驗程式、原始輸出與分析程式，可重現報告中的表 2、表 3、圖 2 與第三節之描述性分析。
@@ -37,6 +36,12 @@
 - `大表.csv`：測試期逐日決策合併表（每列一個 AI × 回合 × 日）
 - `paths.json`：所有價格路徑；`run_log.jsonl`：執行紀錄（程式雜湊、模型版本、token 與費用）
 - `analysis/`：迴歸結果；`台股大型股60天漲跌幅.xlsx`：路徑幅度依據；`客群設定表.xlsx`：表 1
+
+**資料來源與授權**：本資料包不含任何經學校或機構授權取得之非公開資料（如 TEJ、AREMOS）。
+- 實驗資料（`results_main.zip`、`大表.csv`、`run_log.jsonl`）：本研究呼叫 OpenAI API（gpt-4.1-2025-04-14）自行產生。
+- 價格路徑（`paths.json`）：程式依固定種子模擬產生，非真實股價。
+- `台股大型股60天漲跌幅.xlsx`：由 `calc_60d_range.py` 透過 yfinance 下載 Yahoo Finance 公開日收盤價（20 檔大型股，2015–2025）計算之彙總統計，未附原始價格。
+- `客群設定表.xlsx`：研究者自行設定之客群參數。
 
 ## 重現步驟
 ```
